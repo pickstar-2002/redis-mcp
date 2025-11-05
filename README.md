@@ -7,6 +7,10 @@
 
 > 🔧 一个功能强大的 Redis MCP (Model Context Protocol) 服务器，为 AI 编辑器提供完整的 Redis 数据库操作能力
 
+<a href="https://glama.ai/mcp/servers/@pickstar-2002/redis-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@pickstar-2002/redis-mcp/badge" alt="Redis MCP server" />
+</a>
+
 ## ✨ 特性
 
 - 🔌 **即插即用**: 支持所有主流 AI 编辑器 (Cursor, WindSurf, CodeBuddy 等)
